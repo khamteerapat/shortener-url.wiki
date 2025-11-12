@@ -29,7 +29,7 @@ cd ./<path>/shortener-url
 ```
 ***
 ### 3. การรันโปรแกรมด้วย Docker Compose
-ภายในโฟลเดอร์โปรเจ็กต์ รันคำสั่ง:
+ภายในโฟลเดอร์โปรเจ็กต์ เปิดโปรแกรม Docker Desktop และ รันคำสั่ง:
 ```
 docker compose up -d
 ```
