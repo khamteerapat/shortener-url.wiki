@@ -1,7 +1,7 @@
 ### เอกสาร
 
 ลิงก์เอกสารออนไลน์
-[Postman Documentation - Shorten URL API](https://documenter.getpostman.com/view/14101300/2sB3Wttew2])
+[Postman Documentation - Shorten URL API](https://documenter.getpostman.com/view/14101300/2sB3Wttew2)
 
 หรือ
 
